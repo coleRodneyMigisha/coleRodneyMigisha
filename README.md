@@ -48,10 +48,10 @@ At the Civil Aviation Authority I built a web-based passenger complaints system 
 ## Recently active
 
 <!-- recent:start -->
-- [`cv_project_LipScribe`](https://github.com/coleRodneyMigisha/cv_project_LipScribe) · LipScribe: lip reading alongside audio for captions that hold up in noisy rooms (team project) <sub>30 Nov 2026</sub>
-- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>30 Nov 2026</sub>
-- [`study-room-frontend`](https://github.com/coleRodneyMigisha/study-room-frontend) · StudyRoom: step-through lessons, browser labs, mock exams and an AI study buddy for four university course units <sub>24 Nov 2026</sub>
-- [`ghostmd`](https://github.com/coleRodneyMigisha/ghostmd) · Keyboard-first Markdown reader and editor for Linux, in Rust and GTK 4 <sub>22 Nov 2026</sub>
+- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>1 Dec 2026</sub>
+- [`cicd-lab`](https://github.com/coleRodneyMigisha/cicd-lab) · Course lab: Express and TypeScript app with tests, GitHub Actions and deployment to Render <sub>1 Dec 2026</sub>
+- [`spotify-clone`](https://github.com/coleRodneyMigisha/spotify-clone) · Encore: a Spotify-style music player streaming full-length songs from Audius <sub>1 Dec 2026</sub>
+- [`random_side_programs`](https://github.com/coleRodneyMigisha/random_side_programs) <sub>1 Dec 2026</sub>
 <!-- recent:end -->
 
 ## Stack
@@ -112,4 +112,4 @@ My faith in Christ shapes how I work and how I treat people.
 
 ---
 
-<sub>Age, recent activity and the activity cards refresh daily through a [GitHub Action](.github/workflows/refresh.yml). Last refreshed <!-- updated:start -->30 November 2026<!-- updated:end -->.</sub>
+<sub>Age, recent activity and the activity cards refresh daily through a [GitHub Action](.github/workflows/refresh.yml). Last refreshed <!-- updated:start -->1 December 2026<!-- updated:end -->.</sub>
