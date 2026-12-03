@@ -48,7 +48,7 @@ At the Civil Aviation Authority I built a web-based passenger complaints system 
 ## Recently active
 
 <!-- recent:start -->
-- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>1 Dec 2026</sub>
+- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>2 Dec 2026</sub>
 - [`cicd-lab`](https://github.com/coleRodneyMigisha/cicd-lab) · Course lab: Express and TypeScript app with tests, GitHub Actions and deployment to Render <sub>1 Dec 2026</sub>
 - [`spotify-clone`](https://github.com/coleRodneyMigisha/spotify-clone) · Encore: a Spotify-style music player streaming full-length songs from Audius <sub>1 Dec 2026</sub>
 - [`random_side_programs`](https://github.com/coleRodneyMigisha/random_side_programs) <sub>1 Dec 2026</sub>
@@ -112,4 +112,4 @@ My faith in Christ shapes how I work and how I treat people.
 
 ---
 
-<sub>Age, recent activity and the activity cards refresh daily through a [GitHub Action](.github/workflows/refresh.yml). Last refreshed <!-- updated:start -->1 December 2026<!-- updated:end -->.</sub>
+<sub>Age, recent activity and the activity cards refresh daily through a [GitHub Action](.github/workflows/refresh.yml). Last refreshed <!-- updated:start -->3 December 2026<!-- updated:end -->.</sub>
