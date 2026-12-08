@@ -21,11 +21,20 @@ I'm in my third year of a Bachelor of Science at Uganda Christian University, on
 
 My work usually starts with a reason, and the next few hours are me making sure I don't lose sight of it while the thing takes shape. I care about *why* something works, and I like finishing the job: a model that goes live behind a dashboard, not one that stays in a notebook.
 
+## Lately
+
+- **[semi-colon](https://github.com/coleRodneyMigisha/semi-colon)** · a lightweight code editor with a JetBrains feel, built on Zed, with notebooks, databases, API requests and LaTeX inside
+- **the_wheel** · a Linux distribution for programmers, built from source with a friend, from the first compiler to an ISO that boots and installs (private for now)
+- **[umeme](https://github.com/coleRodneyMigisha/umeme)** · a battery and power-cut guard that learns how long my laptop really lasts, with a small kernel module in C
+- **[ghostmd](https://github.com/coleRodneyMigisha/ghostmd)**, **[ghostpdf](https://github.com/coleRodneyMigisha/ghostpdf)** and **[ghostweb](https://github.com/coleRodneyMigisha/ghostweb)** · keyboard-first viewers for Markdown, PDF and HTML, in Rust and GTK 4
+- **Chapchap** · short, cited answers from a language model running on my own laptop
+
 ## What I bring
 
 - **Machine learning.** Feature engineering and classical models on messy, real-world data (scikit-learn, LightGBM), and computer vision with PyTorch and OpenCV.
 - **Data engineering.** Pipelines that turn separate, untidy sources into validated, analysis-ready tables, with pandas, Spark, DuckDB, Parquet and Airflow, and tests that prove it.
 - **Automation.** Scheduled jobs and small services that keep running when nobody is watching, built on GitHub Actions, FastAPI and the APIs of the tools people already use.
+- **Systems.** Linux from the kernel up: building from source, services, packaging and releases, with Rust, C and shell.
 - **Interfaces and design.** React and Next.js on the web, PySide6 and GTK 4 with Rust on the desktop, and Figma, Illustrator and Inkscape for the visuals. I care about how the work looks as much as how it runs.
 
 ## Experience
@@ -62,6 +71,7 @@ At the Civil Aviation Authority I built a web-based passenger complaints system 
 ![JavaScript](https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-24292f?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-24292f?style=flat-square&logo=cplusplus&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-24292f?style=flat-square&logo=rust&logoColor=white)
 
