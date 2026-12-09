@@ -57,10 +57,10 @@ At the Civil Aviation Authority I built a web-based passenger complaints system 
 ## Recently active
 
 <!-- recent:start -->
-- [`semi-colon`](https://github.com/coleRodneyMigisha/semi-colon) · A lightweight code editor with a JetBrains feel, built on Zed <sub>8 Dec 2026</sub>
-- [`umeme`](https://github.com/coleRodneyMigisha/umeme) · umeme is a Rust service that reads the battery straight from Linux's `/sys`, every 30 seconds. It keeps the readings in SQLite and learns the real drain rate from pairs of nearby readings, instead of trusting the kernel's estimate. <sub>8 Dec 2026</sub>
-- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>8 Dec 2026</sub>
-- [`ghostmd`](https://github.com/coleRodneyMigisha/ghostmd) · Keyboard-first Markdown reader and editor for Linux, in Rust and GTK 4 <sub>5 Dec 2026</sub>
+- [`umeme`](https://github.com/coleRodneyMigisha/umeme) · Battery and power-cut guard: learns real runtime, warns, saves work, suspends <sub>9 Dec 2026</sub>
+- [`cv_project_LipScribe`](https://github.com/coleRodneyMigisha/cv_project_LipScribe) · LipScribe: lip reading alongside audio for captions that hold up in noisy rooms (team project) <sub>9 Dec 2026</sub>
+- [`ghostweb`](https://github.com/coleRodneyMigisha/ghostweb) · A small offline viewer for local HTML files (Rust, GTK 4, WebKit) <sub>9 Dec 2026</sub>
+- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>9 Dec 2026</sub>
 <!-- recent:end -->
 
 ## Stack
@@ -122,4 +122,4 @@ My faith in Christ shapes how I work and how I treat people.
 
 ---
 
-<sub>Age, recent activity and the activity cards refresh daily through a [GitHub Action](.github/workflows/refresh.yml). Last refreshed <!-- updated:start -->8 December 2026<!-- updated:end -->.</sub>
+<sub>Age, recent activity and the activity cards refresh daily through a [GitHub Action](.github/workflows/refresh.yml). Last refreshed <!-- updated:start -->9 December 2026<!-- updated:end -->.</sub>
