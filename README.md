@@ -57,10 +57,10 @@ At the Civil Aviation Authority I built a web-based passenger complaints system 
 ## Recently active
 
 <!-- recent:start -->
-- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>10 Dec 2026</sub>
+- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>11 Dec 2026</sub>
+- [`univenv`](https://github.com/coleRodneyMigisha/univenv) <sub>11 Dec 2026</sub>
 - [`umeme`](https://github.com/coleRodneyMigisha/umeme) · Battery and power-cut guard: learns real runtime, warns, saves work, suspends <sub>9 Dec 2026</sub>
 - [`cv_project_LipScribe`](https://github.com/coleRodneyMigisha/cv_project_LipScribe) · LipScribe: lip reading alongside audio for captions that hold up in noisy rooms (team project) <sub>9 Dec 2026</sub>
-- [`ghostweb`](https://github.com/coleRodneyMigisha/ghostweb) · A small offline viewer for local HTML files (Rust, GTK 4, WebKit) <sub>9 Dec 2026</sub>
 <!-- recent:end -->
 
 ## Stack
@@ -122,4 +122,4 @@ My faith in Christ shapes how I work and how I treat people.
 
 ---
 
-<sub>Age, recent activity and the activity cards refresh daily through a [GitHub Action](.github/workflows/refresh.yml). Last refreshed <!-- updated:start -->10 December 2026<!-- updated:end -->.</sub>
+<sub>Age, recent activity and the activity cards refresh daily through a [GitHub Action](.github/workflows/refresh.yml). Last refreshed <!-- updated:start -->11 December 2026<!-- updated:end -->.</sub>
