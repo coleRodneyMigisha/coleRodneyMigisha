@@ -5,10 +5,10 @@
 Computer Science, Uganda Christian University · AI and Robotics track · Mukono, Uganda
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-migisha.pages.dev-24292f?style=flat-square&logo=googlechrome&logoColor=white)](https://migisha.pages.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cole_Rodney_Migisha-24292f?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cole-rodney-migisha-153aaa35a)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cole_Rodney_Migisha-24292f?style=flat-square)](https://www.linkedin.com/in/cole-rodney-migisha-153aaa35a)
 [![Email](https://img.shields.io/badge/Email-crmigisha@gmail.com-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:crmigisha@gmail.com)
 [![CV](https://img.shields.io/badge/CV-Download-24292f?style=flat-square&logo=readthedocs&logoColor=white)](https://migisha.pages.dev/cole_rodney_migisha_cv.pdf)
-[![Zindi](https://img.shields.io/badge/Zindi-cole-24292f?style=flat-square&logo=kaggle&logoColor=white)](https://zindi.world/users/cole)
+[![Zindi](https://img.shields.io/badge/Zindi-cole-24292f?style=flat-square)](https://zindi.world/users/cole)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-24292f?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/DQXxBJcpeB/)
 
 > **Open to internships and entry-level roles** in machine learning, data engineering and automation. The quickest way to reach me is [email](mailto:crmigisha@gmail.com).
@@ -67,7 +67,7 @@ At the Civil Aviation Authority I built a web-based passenger complaints system 
 
 **Languages**<br>
 ![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-24292f?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-24292f?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white)
@@ -87,7 +87,7 @@ At the Civil Aviation Authority I built a web-based passenger complaints system 
 
 **Backend, frontend and tooling**<br>
 ![FastAPI](https://img.shields.io/badge/FastAPI-24292f?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-24292f?style=flat-square&logo=django&logoColor=white)
+![Django](https://img.shields.io/badge/Django-24292f?style=flat-square)
 ![React](https://img.shields.io/badge/React-24292f?style=flat-square&logo=react&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square&logo=postgresql&logoColor=white)
@@ -98,7 +98,7 @@ At the Civil Aviation Authority I built a web-based passenger complaints system 
 
 **Design**<br>
 ![Figma](https://img.shields.io/badge/Figma-24292f?style=flat-square&logo=figma&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-24292f?style=flat-square&logo=adobeillustrator&logoColor=white)
+![Illustrator](https://img.shields.io/badge/Illustrator-24292f?style=flat-square)
 ![Inkscape](https://img.shields.io/badge/Inkscape-24292f?style=flat-square&logo=inkscape&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-24292f?style=flat-square&logo=blender&logoColor=white)
 
