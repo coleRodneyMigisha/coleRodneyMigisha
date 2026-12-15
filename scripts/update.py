@@ -72,7 +72,7 @@ query($login: String!) {
                  orderBy: {field: PUSHED_AT, direction: DESC}) {
       totalCount
       nodes {
-        name description url pushedAt isFork isArchived
+        name description url pushedAt isFork isArchived stargazerCount
         languages(first: 20, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name } }
         }
@@ -139,6 +139,7 @@ def summarise(user: dict, today: date) -> dict:
         "contributions": calendar["totalContributions"],
         "streak": streak,
         "repos": user["repositories"]["totalCount"],
+        "stars": sum(r["stargazerCount"] for r in repos),
         "active_days": sum(1 for c in counts.values() if c > 0),
         "weekly": weekly,
         "languages": sorted(languages.items(), key=lambda kv: kv[1], reverse=True),
@@ -170,6 +171,7 @@ def stats_svg(stats: dict, theme: dict) -> str:
         (f"{stats['streak']}", "Day streak"),
         (f"{stats['active_days']}", "Active days, past year"),
         (f"{stats['repos']}", "Public repositories"),
+        (f"{stats['stars']}", "Stars received"),
     ]
     column = (width - 2 * pad) / len(metrics)
     body = []
@@ -249,7 +251,8 @@ def recent_block(stats: dict) -> str:
         pushed = datetime.fromisoformat(repo["pushedAt"].replace("Z", "+00:00")).astimezone(TZ)
         about = repo.get("description") or ""
         about = f" · {about.replace('|', '/').strip()}" if about else ""
-        rows.append(f"- [`{repo['name']}`]({repo['url']}){about} <sub>{pushed:%-d %b %Y}</sub>")
+        stars = f" · ★ {repo['stargazerCount']}" if repo["stargazerCount"] else ""
+        rows.append(f"- [`{repo['name']}`]({repo['url']}){about} <sub>{pushed:%-d %b %Y}{stars}</sub>")
     return "\n".join(rows)
 
 

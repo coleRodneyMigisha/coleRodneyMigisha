@@ -57,9 +57,9 @@ At the Civil Aviation Authority I built a web-based passenger complaints system 
 ## Recently active
 
 <!-- recent:start -->
-- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>14 Dec 2026</sub>
+- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>15 Dec 2026</sub>
+- [`univenv`](https://github.com/coleRodneyMigisha/univenv) <sub>15 Dec 2026</sub>
 - [`semi-colon`](https://github.com/coleRodneyMigisha/semi-colon) · A lightweight code editor with a JetBrains feel, built on Zed <sub>13 Dec 2026</sub>
-- [`univenv`](https://github.com/coleRodneyMigisha/univenv) <sub>13 Dec 2026</sub>
 - [`umeme`](https://github.com/coleRodneyMigisha/umeme) · Battery and power-cut guard: learns real runtime, warns, saves work, suspends <sub>13 Dec 2026</sub>
 <!-- recent:end -->
 
@@ -122,4 +122,4 @@ My faith in Christ shapes how I work and how I treat people.
 
 ---
 
-<sub>Age, recent activity and the activity cards refresh daily through a [GitHub Action](.github/workflows/refresh.yml). Last refreshed <!-- updated:start -->14 December 2026<!-- updated:end -->.</sub>
+<sub>Age, recent activity and the activity cards refresh daily through a [GitHub Action](.github/workflows/refresh.yml). Last refreshed <!-- updated:start -->15 December 2026<!-- updated:end -->.</sub>
