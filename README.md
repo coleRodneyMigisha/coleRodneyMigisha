@@ -57,9 +57,9 @@ At the Civil Aviation Authority I built a web-based passenger complaints system 
 ## Recently active
 
 <!-- recent:start -->
+- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>16 Dec 2026</sub>
 - [`univenv`](https://github.com/coleRodneyMigisha/univenv) <sub>16 Dec 2026</sub>
 - [`semi-colon`](https://github.com/coleRodneyMigisha/semi-colon) · A lightweight code editor with a JetBrains feel, built on Zed <sub>15 Dec 2026</sub>
-- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>15 Dec 2026</sub>
 - [`umeme`](https://github.com/coleRodneyMigisha/umeme) · Battery and power-cut guard: learns real runtime, warns, saves work, suspends <sub>13 Dec 2026</sub>
 <!-- recent:end -->
 
