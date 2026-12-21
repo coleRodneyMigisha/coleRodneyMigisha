@@ -25,7 +25,9 @@ My work usually starts with a reason, and the next few hours are me making sure 
 
 - **[semi-colon](https://github.com/coleRodneyMigisha/semi-colon)** · a lightweight code editor with a JetBrains feel, built on Zed, with notebooks, databases, API requests and LaTeX inside
 - **the_wheel** · a Linux distribution for programmers, built from source with a friend, from the first compiler to an ISO that boots and installs (private for now)
-- **[umeme](https://github.com/coleRodneyMigisha/umeme)** · a battery and power-cut guard that learns how long my laptop really lasts, with a small kernel module in C
+- **[univenv](https://github.com/coleRodneyMigisha/univenv)** · one shared store for the packages of every project on my laptop (Python, JavaScript, Java and more), so nothing is saved twice and idle projects clean themselves up
+- **[maktaba](https://github.com/coleRodneyMigisha/maktaba)** · a search engine for my own books and notes, written from the parts up in Java, with page numbers
+- **[umeme](https://github.com/coleRodneyMigisha/umeme)** · a battery and power-cut guard that learns how long my laptop really lasts, with a small kernel module in C (on [crates.io](https://crates.io/crates/umeme))
 - **[ghostmd](https://github.com/coleRodneyMigisha/ghostmd)**, **[ghostpdf](https://github.com/coleRodneyMigisha/ghostpdf)** and **[ghostweb](https://github.com/coleRodneyMigisha/ghostweb)** · keyboard-first viewers for Markdown, PDF and HTML, in Rust and GTK 4
 - **Chapchap** · short, cited answers from a language model running on my own laptop
 
