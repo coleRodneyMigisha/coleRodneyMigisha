@@ -59,10 +59,10 @@ At the Civil Aviation Authority I built a web-based passenger complaints system 
 ## Recently active
 
 <!-- recent:start -->
+- [`semi-colon`](https://github.com/coleRodneyMigisha/semi-colon) · A lightweight code editor with a JetBrains feel, built on Zed <sub>25 Dec 2026</sub>
+- [`cv_project_LipScribe`](https://github.com/coleRodneyMigisha/cv_project_LipScribe) · LipScribe: lip reading alongside audio for captions that hold up in noisy rooms (team project) <sub>25 Dec 2026</sub>
+- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>25 Dec 2026</sub>
 - [`univenv`](https://github.com/coleRodneyMigisha/univenv) <sub>24 Dec 2026</sub>
-- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>24 Dec 2026</sub>
-- [`notion-personal-hq`](https://github.com/coleRodneyMigisha/notion-personal-hq) · My paper-notebook planning system rebuilt in Notion, with a terminal task viewer and Dayglass sync <sub>24 Dec 2026</sub>
-- [`dayglass`](https://github.com/coleRodneyMigisha/dayglass) · Minimalist glass daily planner for the Ubuntu desktop, with offline-first Notion sync and a focus timer <sub>24 Dec 2026</sub>
 <!-- recent:end -->
 
 ## Stack
@@ -124,4 +124,4 @@ My faith in Christ shapes how I work and how I treat people.
 
 ---
 
-<sub>Age, recent activity and the activity cards refresh daily through a [GitHub Action](.github/workflows/refresh.yml). Last refreshed <!-- updated:start -->24 December 2026<!-- updated:end -->.</sub>
+<sub>Age, recent activity and the activity cards refresh daily through a [GitHub Action](.github/workflows/refresh.yml). Last refreshed <!-- updated:start -->25 December 2026<!-- updated:end -->.</sub>
