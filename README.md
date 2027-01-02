@@ -59,7 +59,7 @@ At the Civil Aviation Authority I built a web-based passenger complaints system 
 ## Recently active
 
 <!-- recent:start -->
-- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>1 Jan 2027</sub>
+- [`portfolio`](https://github.com/coleRodneyMigisha/portfolio) · my portfolio <sub>2 Jan 2027</sub>
 - [`space-shooter`](https://github.com/coleRodneyMigisha/space-shooter) · They're coming down. A small space shooter in Python, for computer and Android <sub>28 Dec 2026</sub>
 - [`tetris`](https://github.com/coleRodneyMigisha/tetris) · Tetris in Python, with touch controls for Android <sub>28 Dec 2026</sub>
 - [`youtube-downloader`](https://github.com/coleRodneyMigisha/youtube-downloader) · For the days the internet is not <sub>28 Dec 2026</sub>
@@ -124,4 +124,4 @@ My faith in Christ shapes how I work and how I treat people.
 
 ---
 
-<sub>Age, recent activity and the activity cards refresh daily through a [GitHub Action](.github/workflows/refresh.yml). Last refreshed <!-- updated:start -->1 January 2027<!-- updated:end -->.</sub>
+<sub>Age, recent activity and the activity cards refresh daily through a [GitHub Action](.github/workflows/refresh.yml). Last refreshed <!-- updated:start -->2 January 2027<!-- updated:end -->.</sub>
